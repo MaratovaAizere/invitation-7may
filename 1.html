@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Приглашение</title>
+
+<style>
+body {
+  margin: 0;
+  background: #f5f5f5;
+  font-family: "Georgia", serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Контейнер */
+.container {
+  text-align: center;
+}
+
+/* Картинка */
+.invite-img {
+  width: 500px;
+  max-width: 90%;
+  transition: transform 0.3s ease;
+}
+
+/* Кнопка */
+.open-btn {
+  margin-top: 25px;
+  padding: 12px 32px;
+  font-size: 18px;
+  background: transparent;
+  border: 1.5px solid #333;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.open-btn:hover {
+  background: #333;
+  color: white;
+}
+
+/* Второй экран */
+.second {
+  display: none;
+  text-align: center;
+}
+
+/* Вторая картинка */
+.second-img {
+  width: 600px;
+  max-width: 90%;
+  margin-top: 20px;
+}
+
+.second h1 {
+  font-weight: normal;
+  font-size: 32px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Первый экран -->
+<div class="container" id="first">
+  <img src="invite.png" class="invite-img">
+  <br>
+  <button class="open-btn" onclick="openInvite()">Открыть</button>
+</div>
+
+<!-- Второй экран -->
+<div class="second" id="second">
+  <img src="RayanGosling.jpeg" class="second-img">
+</div>
+
+<script>
+function openInvite() {
+  document.getElementById("first").style.display = "none";
+  document.getElementById("second").style.display = "block";
+}
+</script>
+
+</body>
+</html>
